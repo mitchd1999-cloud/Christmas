@@ -1,5 +1,5 @@
 # Christmas
-QR Code (Meant for Phones)
+QR Code
 
 <img src="Christmas-QR-Code.png" alt="QR code linking to the Christmas page" width="250">
 
