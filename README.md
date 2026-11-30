@@ -1,2 +1,2 @@
 # Christmas
-QR Code
+QR Code (Meant for Phones)
